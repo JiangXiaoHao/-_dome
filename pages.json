@@ -1,0 +1,46 @@
+{
+	"pages": [{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/index/create",
+			"style": {
+				"navigationBarTitleText": "轮盘",
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/play/index",
+			"style": {
+				"navigationBarTitleText": "我转",
+				"navigationBarBackgroundColor": "#ffffff",
+				"navigationBarTextStyle": "black"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "轮盘抽奖",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#f8f8f8"
+	},
+	"tabBar": {
+		"backgroundColor": "#f8f9fa",
+		"selectedColor": "#000",
+		"fontSize": "20px",
+		"iconWidth": "30px",
+		"height": "65px",
+		"list": [{
+			"iconPath": "/static/抽奖.png",
+			"selectedIconPath": "/static/抽奖.png",
+			"text": "",
+			"pagePath": "pages/index/index"
+		}]
+	}
+}

@@ -1,0 +1,15 @@
+{
+  "hash": "c7fb96ce",
+  "configHash": "694f135f",
+  "lockfileHash": "7beddabb",
+  "browserHash": "ee20ce9c",
+  "optimized": {
+    "@lucky-canvas/vue": {
+      "src": "../../../../../node_modules/@lucky-canvas/vue/dist/index.esm.js",
+      "file": "@lucky-canvas_vue.js",
+      "fileHash": "2a077633",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

@@ -1,0 +1,30 @@
+
+.container {
+		padding: 20px;
+}
+.header {
+		margin-bottom: 20px;
+}
+.title {
+		font-size: 24px;
+		font-weight: bold;
+}
+.wheel-list {
+		margin-bottom: 20px;
+}
+.wheel-item {
+		padding: 15px;
+		margin-bottom: 10px;
+		border: 1px solid #eee;
+		border-radius: 8px;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+}
+.actions {
+		display: flex;
+		gap: 10px;
+}
+.add-btn {
+		margin-top: 20px;
+}

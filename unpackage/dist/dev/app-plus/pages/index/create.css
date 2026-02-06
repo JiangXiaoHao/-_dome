@@ -1,0 +1,32 @@
+
+.container {
+		padding: 20px;
+}
+.form-group {
+		margin-bottom: 20px;
+}
+.label {
+		display: block;
+		margin-bottom: 8px;
+		font-weight: bold;
+}
+uni-input {
+		border: 1px solid #ddd;
+		padding: 8px;
+		margin-bottom: 10px;
+		width: 100%;
+		box-sizing: border-box;
+}
+.prize-list {
+		margin-bottom: 10px;
+}
+.prize-item {
+		display: flex;
+		gap: 10px;
+		margin-bottom: 10px;
+		align-items: center;
+}
+.prize-item uni-input {
+		flex: 1;
+		margin-bottom: 0;
+}
